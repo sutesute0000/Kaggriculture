@@ -1,0 +1,374 @@
+{
+  "episode_count": 59,
+  "player_count": 118,
+  "reward": {
+    "mean": 85793.22033898305,
+    "median": 85024.5,
+    "min": 44566.0,
+    "max": 154941.0
+  },
+  "collision": {
+    "mean_sell_overlap_total": 1385.2372881355932,
+    "mean_sell_overlap_premium": 720.728813559322,
+    "mean_same_step_sell_total": 880.2203389830509,
+    "mean_same_step_sell_premium": 479.1864406779661
+  },
+  "agent_stats": {
+    "THUNDER THUNDER": {
+      "games": 23,
+      "wins": 9,
+      "win_rate": 0.391304347826087,
+      "mean_reward": 79483.91304347826
+    },
+    "Kaito Fukami": {
+      "games": 20,
+      "wins": 17,
+      "win_rate": 0.85,
+      "mean_reward": 85542.95
+    },
+    "Dmitry Larko": {
+      "games": 12,
+      "wins": 6,
+      "win_rate": 0.5,
+      "mean_reward": 82536.91666666667
+    },
+    "Victor @ Tufa Labs": {
+      "games": 9,
+      "wins": 2,
+      "win_rate": 0.2222222222222222,
+      "mean_reward": 85918.77777777778
+    },
+    "Ueddy": {
+      "games": 8,
+      "wins": 3,
+      "win_rate": 0.375,
+      "mean_reward": 84309.5
+    },
+    "Abracadabra": {
+      "games": 5,
+      "wins": 1,
+      "win_rate": 0.2,
+      "mean_reward": 80150.8
+    },
+    "Valmorlee": {
+      "games": 4,
+      "wins": 2,
+      "win_rate": 0.5,
+      "mean_reward": 90199.25
+    },
+    "Erfan Eshratifar": {
+      "games": 4,
+      "wins": 2,
+      "win_rate": 0.5,
+      "mean_reward": 85933.5
+    },
+    "fistyee": {
+      "games": 4,
+      "wins": 4,
+      "win_rate": 1.0,
+      "mean_reward": 85892.5
+    },
+    "Efe Can Celiksoy": {
+      "games": 3,
+      "wins": 1,
+      "win_rate": 0.3333333333333333,
+      "mean_reward": 109289.33333333333
+    },
+    "JALKARNA GAUTAM": {
+      "games": 3,
+      "wins": 2,
+      "win_rate": 0.6666666666666666,
+      "mean_reward": 76357.0
+    },
+    "bhavya shah": {
+      "games": 3,
+      "wins": 3,
+      "win_rate": 1.0,
+      "mean_reward": 91545.66666666667
+    },
+    "カワシギ": {
+      "games": 3,
+      "wins": 3,
+      "win_rate": 1.0,
+      "mean_reward": 110953.33333333333
+    },
+    "Jince": {
+      "games": 2,
+      "wins": 1,
+      "win_rate": 0.5,
+      "mean_reward": 97452.5
+    },
+    "Tom3": {
+      "games": 2,
+      "wins": 2,
+      "win_rate": 1.0,
+      "mean_reward": 81164.5
+    },
+    "Steve421471": {
+      "games": 2,
+      "wins": 1,
+      "win_rate": 0.5,
+      "mean_reward": 91642.0
+    },
+    "Freddy": {
+      "games": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_reward": 91617.0
+    },
+    "HealthStone": {
+      "games": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_reward": 97601.0
+    },
+    "TIM": {
+      "games": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_reward": 79477.0
+    },
+    "boatlee": {
+      "games": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_reward": 57099.0
+    },
+    "MilanJoshi": {
+      "games": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_reward": 92207.0
+    },
+    "aisamhottman": {
+      "games": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_reward": 119767.0
+    },
+    "Trex": {
+      "games": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_reward": 88593.0
+    },
+    "Raoul Biagioni": {
+      "games": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_reward": 94786.0
+    },
+    "Nikita Lugovoy": {
+      "games": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_reward": 56017.0
+    },
+    "Syed Muhammad Gillani": {
+      "games": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_reward": 126125.0
+    },
+    "vladee": {
+      "games": 1,
+      "wins": 0,
+      "win_rate": 0.0,
+      "mean_reward": 89325.0
+    }
+  },
+  "winner_minus_loser": [
+    {
+      "metric": "hires",
+      "mean": 4.830508474576271,
+      "median": 3.0,
+      "positive_games": 36
+    },
+    {
+      "metric": "lands",
+      "mean": 0.01694915254237288,
+      "median": 0.0,
+      "positive_games": 1
+    },
+    {
+      "metric": "care_actions",
+      "mean": 6.47457627118644,
+      "median": 0.0,
+      "positive_games": 23
+    },
+    {
+      "metric": "feed_actions",
+      "mean": 6.864406779661017,
+      "median": 0.0,
+      "positive_games": 28
+    },
+    {
+      "metric": "water_actions",
+      "mean": 3.5084745762711864,
+      "median": 2.0,
+      "positive_games": 34
+    },
+    {
+      "metric": "harvest_actions",
+      "mean": 2.135593220338983,
+      "median": 1.0,
+      "positive_games": 31
+    },
+    {
+      "metric": "fertilize_actions",
+      "mean": 3.610169491525424,
+      "median": 0.0,
+      "positive_games": 27
+    },
+    {
+      "metric": "collect_fertilizer_actions",
+      "mean": 6.3559322033898304,
+      "median": 0.0,
+      "positive_games": 23
+    },
+    {
+      "metric": "dig_actions",
+      "mean": -2.0,
+      "median": -1.0,
+      "positive_games": 18
+    },
+    {
+      "metric": "total_sell",
+      "mean": 188.1864406779661,
+      "median": 42.0,
+      "positive_games": 45
+    },
+    {
+      "metric": "premium_sell",
+      "mean": 15.677966101694915,
+      "median": 7.0,
+      "positive_games": 43
+    },
+    {
+      "metric": "total_requested_sell",
+      "mean": 146.08474576271186,
+      "median": 72.0,
+      "positive_games": 38
+    },
+    {
+      "metric": "premium_requested_sell",
+      "mean": -33.644067796610166,
+      "median": 0.0,
+      "positive_games": 28
+    },
+    {
+      "metric": "floor_sell",
+      "mean": -11.813559322033898,
+      "median": -9.0,
+      "positive_games": 14
+    },
+    {
+      "metric": "sell_WHEAT",
+      "mean": 103.38983050847457,
+      "median": 10.0,
+      "positive_games": 37
+    },
+    {
+      "metric": "sell_CARROT",
+      "mean": 0.9152542372881356,
+      "median": 0.0,
+      "positive_games": 3
+    },
+    {
+      "metric": "sell_TOMATO",
+      "mean": 0.0,
+      "median": 0.0,
+      "positive_games": 0
+    },
+    {
+      "metric": "sell_STRAWBERRY",
+      "mean": -4.423728813559322,
+      "median": 2.0,
+      "positive_games": 32
+    },
+    {
+      "metric": "sell_MELON",
+      "mean": 2.9491525423728815,
+      "median": 0.0,
+      "positive_games": 16
+    },
+    {
+      "metric": "sell_EGG",
+      "mean": 0.0,
+      "median": 0.0,
+      "positive_games": 0
+    },
+    {
+      "metric": "sell_MILK",
+      "mean": 0.6440677966101694,
+      "median": 0.0,
+      "positive_games": 25
+    },
+    {
+      "metric": "sell_WOOL",
+      "mean": 16.508474576271187,
+      "median": 6.0,
+      "positive_games": 34
+    },
+    {
+      "metric": "sell_FERTILIZER",
+      "mean": 68.20338983050847,
+      "median": -2.0,
+      "positive_games": 25
+    },
+    {
+      "metric": "plant_WHEAT",
+      "mean": 0.7457627118644068,
+      "median": 1.0,
+      "positive_games": 33
+    },
+    {
+      "metric": "plant_CARROT",
+      "mean": 0.4067796610169492,
+      "median": 0.0,
+      "positive_games": 3
+    },
+    {
+      "metric": "plant_TOMATO",
+      "mean": 0.0,
+      "median": 0.0,
+      "positive_games": 0
+    },
+    {
+      "metric": "plant_STRAWBERRY",
+      "mean": -0.7627118644067796,
+      "median": 0.0,
+      "positive_games": 13
+    },
+    {
+      "metric": "plant_MELON",
+      "mean": 0.2033898305084746,
+      "median": 0.0,
+      "positive_games": 9
+    },
+    {
+      "metric": "plant_EGG",
+      "mean": 0.0,
+      "median": 0.0,
+      "positive_games": 0
+    },
+    {
+      "metric": "plant_MILK",
+      "mean": 0.0,
+      "median": 0.0,
+      "positive_games": 0
+    },
+    {
+      "metric": "plant_WOOL",
+      "mean": 0.0,
+      "median": 0.0,
+      "positive_games": 0
+    },
+    {
+      "metric": "plant_FERTILIZER",
+      "mean": 0.0,
+      "median": 0.0,
+      "positive_games": 0
+    }
+  ]
+}

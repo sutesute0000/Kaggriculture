@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "source_episode_id": 92644257,
+  "source_seed": 703906185,
+  "source_player": "researchstudio.site",
+  "source_seat": 1,
+  "replay_step_range": [1, 7],
+  "development_action_index_range": [0, 6],
+  "turn_count": 7,
+  "random_weed_risk_through_cut": true,
+  "weed_policy": "clear_with_same-day-idle-unit-when-reachable-otherwise-defer-to-next-day",
+  "canonical_actions_sha256": "dd584d77b9e69e7eb4f93b9e514d895740f72b9ed2f48145e1eb29dc18e1085c",
+  "actions": [
+    {
+      "farmer": ["BUILD_PASTURE"],
+      "hands": [],
+      "market": [
+        ["HIRE"],
+        ["HIRE"],
+        ["HIRE"],
+        ["HIRE"],
+        ["HIRE"],
+        ["BUY_ANIMAL", "COW", 2],
+        ["BUY_ANIMAL", "SHEEP", 2],
+        ["BUY_SEED", "MELON", 9],
+        ["BUY_SEED", "WHEAT", 7]
+      ]
+    },
+    {
+      "farmer": ["WEST"],
+      "hands": [
+        ["WEST"],
+        ["NORTH"],
+        ["WEST"],
+        ["WEST"],
+        ["WEST"]
+      ],
+      "market": []
+    },
+    {
+      "farmer": ["WEST"],
+      "hands": [
+        ["WEST"],
+        ["NORTH"],
+        ["NORTH"],
+        ["NORTH"],
+        ["NORTH"]
+      ],
+      "market": []
+    },
+    {
+      "farmer": ["BUILD_PASTURE"],
+      "hands": [
+        ["BUILD_PASTURE"],
+        ["BUILD_PASTURE"],
+        ["PICKUP", "COW", 2],
+        ["BUILD_PASTURE"],
+        ["NORTH"]
+      ],
+      "market": []
+    },
+    {
+      "farmer": ["WEST"],
+      "hands": [
+        ["EAST"],
+        ["WEST"],
+        ["PLACE", "COW"],
+        ["WEST"],
+        ["BUILD_PASTURE"]
+      ],
+      "market": []
+    },
+    {
+      "farmer": ["PLANT", "MELON"],
+      "hands": [
+        ["PICKUP", "SHEEP", 2],
+        ["NORTH"],
+        ["NORTH"],
+        ["PLANT", "MELON"],
+        ["SOUTH"]
+      ],
+      "market": [
+        ["BUY_PRODUCT", "WHEAT", 1]
+      ]
+    },
+    {
+      "farmer": ["WATER"],
+      "hands": [
+        ["PICKUP", "WHEAT", 1],
+        ["PLANT", "MELON"],
+        ["PLACE", "COW"],
+        ["WATER"],
+        ["SOUTH"]
+      ],
+      "market": []
+    }
+  ],
+  "source_cut_state_after_turn_7": {
+    "day": 0,
+    "hour": 7,
+    "money": 370.0,
+    "farmer": [1, 4],
+    "hands": [[4, 4], [3, 2], [4, 3], [2, 3], [4, 4]],
+    "hires_today": 5,
+    "unlocked_quadrants": ["NW"],
+    "seeds_nonzero": {
+      "MELON": 6,
+      "WHEAT": 7
+    },
+    "shed_nonzero": {},
+    "inventories_nonzero": [
+      {},
+      {"SHEEP": 2, "WHEAT": 1},
+      {},
+      {},
+      {},
+      {}
+    ],
+    "tiles": [
+      {"position": [3, 2], "kind": "PLANT", "crop": "MELON", "watered_today": false, "planted_day": 0, "yield_units": 1},
+      {"position": [4, 2], "kind": "PASTURE", "animal": null},
+      {"position": [2, 3], "kind": "PLANT", "crop": "MELON", "watered_today": true, "planted_day": 0, "yield_units": 1},
+      {"position": [3, 3], "kind": "PASTURE", "animal": null},
+      {"position": [4, 3], "kind": "PASTURE", "animal": "COW", "fed_today": false, "cared_today": false, "yield_units": 0},
+      {"position": [1, 4], "kind": "PLANT", "crop": "MELON", "watered_today": true, "planted_day": 0, "yield_units": 1},
+      {"position": [2, 4], "kind": "PASTURE", "animal": null},
+      {"position": [3, 4], "kind": "PASTURE", "animal": null},
+      {"position": [4, 4], "kind": "PASTURE", "animal": "COW", "fed_today": false, "cared_today": false, "yield_units": 0}
+    ],
+    "market": {
+      "inventory": {
+        "CARROT": 9999,
+        "EGG": 9999,
+        "FERTILIZER": 10000,
+        "MELON": 9999,
+        "MILK": 9999,
+        "STRAWBERRY": 9999,
+        "TOMATO": 9999,
+        "WHEAT": 9993,
+        "WOOL": 9999
+      },
+      "prices": {
+        "CARROT": 36,
+        "EGG": 50,
+        "FERTILIZER": 100,
+        "MELON": 256,
+        "MILK": 169,
+        "STRAWBERRY": 128,
+        "TOMATO": 60,
+        "WHEAT": 28,
+        "WOOL": 206
+      }
+    },
+    "town_unlocked_shops": []
+  }
+}

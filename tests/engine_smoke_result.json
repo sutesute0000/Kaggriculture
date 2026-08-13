@@ -1,0 +1,219 @@
+{
+  "engine": "kaggle-environments",
+  "engine_version": "1.32.6",
+  "original_prefix_replay": {
+    "seat": 1,
+    "seed": 703906185,
+    "agent_calls": 7,
+    "prefix_exact": true,
+    "state_exact": true,
+    "cut": {
+      "day": 0,
+      "hour": 7,
+      "money": 370.0,
+      "farmer": [
+        1,
+        4
+      ],
+      "hands": [
+        [
+          4,
+          4
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "seeds": {
+        "WHEAT": 7,
+        "MELON": 6
+      },
+      "shed": {},
+      "inventories": [
+        {},
+        {
+          "SHEEP": 2,
+          "WHEAT": 1
+        },
+        {},
+        {},
+        {},
+        {}
+      ],
+      "tiles": [
+        {
+          "position": [
+            3,
+            2
+          ],
+          "tile": {
+            "kind": "PLANT",
+            "crop": "MELON",
+            "planted_day": 0,
+            "watered_today": false,
+            "consecutive_unwatered": 1,
+            "yield_units": 1,
+            "max_lifespan_step": 312,
+            "fertilized_until_day": -1
+          }
+        },
+        {
+          "position": [
+            4,
+            2
+          ],
+          "tile": {
+            "kind": "PASTURE"
+          }
+        },
+        {
+          "position": [
+            2,
+            3
+          ],
+          "tile": {
+            "kind": "PLANT",
+            "crop": "MELON",
+            "planted_day": 0,
+            "watered_today": true,
+            "consecutive_unwatered": 1,
+            "yield_units": 1,
+            "max_lifespan_step": 312,
+            "fertilized_until_day": -1
+          }
+        },
+        {
+          "position": [
+            3,
+            3
+          ],
+          "tile": {
+            "kind": "PASTURE"
+          }
+        },
+        {
+          "position": [
+            4,
+            3
+          ],
+          "tile": {
+            "kind": "PASTURE",
+            "animal": "COW",
+            "placed_day": 0,
+            "yield_units": 0,
+            "consecutive_unfed": 0,
+            "fed_today": false,
+            "cared_today": false,
+            "fertilizer_available": false,
+            "pending_care_bonus": 0
+          }
+        },
+        {
+          "position": [
+            1,
+            4
+          ],
+          "tile": {
+            "kind": "PLANT",
+            "crop": "MELON",
+            "planted_day": 0,
+            "watered_today": true,
+            "consecutive_unwatered": 1,
+            "yield_units": 1,
+            "max_lifespan_step": 312,
+            "fertilized_until_day": -1
+          }
+        },
+        {
+          "position": [
+            2,
+            4
+          ],
+          "tile": {
+            "kind": "PASTURE"
+          }
+        },
+        {
+          "position": [
+            3,
+            4
+          ],
+          "tile": {
+            "kind": "PASTURE"
+          }
+        },
+        {
+          "position": [
+            4,
+            4
+          ],
+          "tile": {
+            "kind": "PASTURE",
+            "animal": "COW",
+            "placed_day": 0,
+            "yield_units": 0,
+            "consecutive_unfed": 0,
+            "fed_today": false,
+            "cared_today": false,
+            "fertilizer_available": false,
+            "pending_care_bonus": 0
+          }
+        }
+      ]
+    }
+  },
+  "full_season_smoke": {
+    "seat": 0,
+    "seed": 703906185,
+    "agent_calls": 719,
+    "replay_steps": 720,
+    "prefix_exact": true,
+    "statuses": [
+      "DONE",
+      "DONE"
+    ],
+    "rewards": [
+      372.0,
+      3000.0
+    ]
+  },
+  "forced_weed_cleanup": {
+    "seat": 0,
+    "seed": 703906185,
+    "weed_spawn_chance": 1.0,
+    "first_observed_weeds": {
+      "step": 24,
+      "day": 1,
+      "hour": 0,
+      "count": 17
+    },
+    "first_confirmed_dig": {
+      "step": 32,
+      "position": [
+        0,
+        0
+      ]
+    },
+    "confirmed_removal_count": 6,
+    "insufficient_time_deferred": true,
+    "cleanup_resumed_next_day": true,
+    "statuses": [
+      "DONE",
+      "DONE"
+    ]
+  },
+  "all_checks_passed": true
+}

@@ -1,0 +1,24 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local credentials
+.env
+.env.*
+kaggle.json
+access_token
+
+# Raw Kaggle episodes and generated submission archives
+data/raw/
+92644257.json
+replays/
+logs/
+submission.tar.gz
+
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
