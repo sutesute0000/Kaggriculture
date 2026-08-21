@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Kaggle API credentials -- never commit
+kaggle*.json
+
+# Build output: regenerate with `python scripts/build_submission.py`
+submission.py
+submission.tar.gz
+
+# Episode replays: the environment's own visualiser bundle is ~15 MB before a
+# single step is recorded. Regenerate with env.render(mode="html").
+replay*.html
+investment_plan.html

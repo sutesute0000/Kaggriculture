@@ -1,0 +1,36 @@
+アイテム,Age0,Age1,Age2,Age3,Age4,Age5,Age6,Age7,Age8,Age9,Age10,Age11,Age12,Age13,Age14,Age15,Age16,収穫数,総アクション,占有日数,種/初期費,肥料費
+小麦,Plant / Water,-,Water,Water,Water / Harvest,,,,,,,,,,,,,4,6,5,10,0
+人参,Plant / Water,-,Water,Water / Harvest,,,,,,,,,,,,,,3,5,4,20,0
+メロン,Plant / Water,-,Water,-,Water,-,Water,Water,Water,Water,Water / Harvest,,,,,,,6,10,11,80,0
+トマト,Plant / Water,-,Water,-,Water,-,Water,Water / Fertilize,Water,Water / Harvest,Water / Fertilize,Harvest,,,,,,8,13,12,50,200
+苺,Plant / Water,-,Water,-,Water,-,Water,-,Water,Water / Fertilize,-,Water,Harvest,Water / Fertilize,-,Water,Harvest,8,14,17,100,200
+ガチョウ,Build-Coop / Place,CFC,CFC,CFC,CFC / Harvest,CFC,CFC / Harvest,CFC,CFC / Harvest,CFC,CFC / Harvest,CFC,CFC / Harvest,CFC,CFC / Harvest,CFC,CFC / Harvest,4個/2日,7手/2日,常設,300,0
+牛,Build-Pasture / Place,CFC,CFC,CFC,CFC,CFC,CFC,CFC,CFC / Harvest,CFC,CFC / Harvest,CFC,CFC / Harvest,CFC,CFC / Harvest,CFC,CFC / Harvest,3個/2日,7手/2日,常設,400,0
+羊,Build-Pasture / Place,CFC,CFC,CFC,CFC,CFC,CFC / Harvest,CFC,CFC,CFC / Harvest,CFC,CFC,CFC / Harvest,CFC,CFC,CFC / Harvest,CFC,4個/3日,10手/3日,常設,500,0
+,,,,,,,,,,,,,,,,,,,,,,
+凡例,CFC = Collection-Fertilize / Feed / Care（3手）,,,,,,,,,,,,,,,,,,,,
+注1,家畜Age0は BUILD_COOP/BUILD_PASTURE + PLACE の2手。別途 PICKUP（1手でn体まとめ可）が倉庫隣接タイルで必要,,,,,,,,,,,,,,,,,,,,
+注2,FEED は毎日ユニット所持品の小麦を1個消費。家畜n体で n個/日の小麦供給が必要,,,,,,,,,,,,,,,,,,,,
+注3,同一セル内は WATER を HARVEST より前のターンに実行すること（一時収穫作物のボーナスはWATERアクション内で即時加算されるため）,,,,,,,,,,,,,,,,,,,,
+注4,家畜は毎日1個の肥料を産出（COLLECT_FERTILIZERで回収・蓄積しない）。ガチョウ/牛は2日で2個、羊は3日で3個,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+アクション数ベクトル a_c(k) — LP入力用,,,,,,,,,,,,,,,,,,,,,
+小麦,2,0,1,1,2,,,,,,,,,,,,,,,,,
+人参,2,0,1,2,,,,,,,,,,,,,,,,,,
+メロン,2,0,1,0,1,0,1,1,1,1,2,,,,,,,,,,,
+トマト,2,0,1,0,1,0,1,2,1,2,2,1,,,,,,,,,,
+苺,2,0,1,0,1,0,1,0,1,2,0,1,1,2,0,1,1,,,,,
+ガチョウ,2,3,3,3,4,3,4,3,4,3,4,3,4,3,4,3,4,,,,,
+牛,2,3,3,3,3,3,3,3,4,3,4,3,4,3,4,3,4,,,,,
+羊,2,3,3,3,3,3,4,3,3,4,3,3,4,3,3,4,3,,,,,
+,,,,,,,,,,,,,,,,,,,,,,
+産出ベクトル yield_c(k),,,,,,,,,,,,,,,,,,,,,
+小麦,0,0,0,0,4,,,,,,,,,,,,,,,,,
+人参,0,0,0,3,,,,,,,,,,,,,,,,,,
+メロン,0,0,0,0,0,0,0,0,0,0,6,,,,,,,,,,,
+トマト,0,0,0,0,0,0,0,0,0,4,0,4,,,,,,,,,,
+苺,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,4,,,,,
+ガチョウ(卵),0,0,0,0,4,0,4,0,4,0,4,0,4,0,4,0,4,,,,,
+牛(乳),0,0,0,0,0,0,0,0,6,0,3,0,3,0,3,0,3,,,,,
+羊(毛),0,0,0,0,0,0,6,0,0,4,0,0,4,0,0,4,0,,,,,
+肥料(全家畜共通),0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,,,,,
