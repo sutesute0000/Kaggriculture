@@ -9,11 +9,16 @@ import copy
 
 import pytest
 
-from kagg import operations as X
-from kagg import market, portfolio, valuation
-from kagg import recipes as R
-from kagg.evaluate import play
-from kagg.farm_agent import FarmAgent
+import kaggriculture as _K
+X = _K
+import kaggriculture as _K
+market = _K
+portfolio = _K
+valuation = _K
+import kaggriculture as _K
+R = _K
+from harness import play
+from kaggriculture import FarmAgent
 
 
 def _obs(day=0, inventories=None, prices=None):
@@ -26,7 +31,7 @@ def _obs(day=0, inventories=None, prices=None):
                    "hires_today": 0}],
         "private": {"shed": {}, "seeds": {}, "inventories": [{}]},
         "market": {"inventory": inv,
-                   "prices": prices or {p: market.price(p, inv[p])
+                   "prices": prices or {p: market.market_price(p, inv[p])
                                         for p in market.PRODUCTS}},
         "town": {"unlocked_shops": []},
     }

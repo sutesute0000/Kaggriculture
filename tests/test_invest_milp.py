@@ -5,11 +5,15 @@ import inspect
 import pytest
 from kaggle_environments import make
 
-from kagg import invest_milp
-from kagg import recipes as R
-from kagg import investment
-from kagg import operations
-from kagg.farm_agent import FarmAgent
+import kaggriculture as _K
+invest_milp = _K
+import kaggriculture as _K
+R = _K
+import kaggriculture as _K
+investment = _K
+import kaggriculture as _K
+operations = _K
+from kaggriculture import FarmAgent
 
 
 def _project(

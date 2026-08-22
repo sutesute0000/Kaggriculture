@@ -7,10 +7,13 @@ docs/REQUIREMENTS.md section 9.
 import pytest
 from kaggle_environments import make
 
-from kagg import operations as O
-from kagg import recipes as R
-from kagg import operations as X
-from kagg.farm_agent import FarmAgent
+import kaggriculture as _K
+O = _K
+import kaggriculture as _K
+R = _K
+import kaggriculture as _K
+X = _K
+from kaggriculture import FarmAgent
 
 
 def _obs():

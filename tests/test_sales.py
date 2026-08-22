@@ -4,7 +4,9 @@ from dataclasses import FrozenInstanceError
 
 import pytest
 
-from kagg import market, sales
+import kaggriculture as _K
+market = _K
+sales = _K
 
 
 def _obs(day=0, inventories=None):
@@ -56,9 +58,9 @@ def test_market_factory_uses_reference_block_not_first_unit_price():
 
     assert value.economic_value == pytest.approx(
         market.cumulative_revenue("MELON", volume, inventory) / volume)
-    assert value.cash_value == market.price("MELON", inventory + volume - 1)
+    assert value.cash_value == market.market_price("MELON", inventory + volume - 1)
     assert value.cash_value <= value.economic_value
-    assert value.cash_value < market.price("MELON", inventory)
+    assert value.cash_value < market.market_price("MELON", inventory)
     assert dict(signal.volume_limits) == {"MELON": volume}
 
 
@@ -77,7 +79,7 @@ def test_committed_production_moves_value_past_the_already_claimed_demand():
     assert value.economic_value == pytest.approx(
         market.cumulative_revenue(
             "MELON", volume, inventory + committed) / volume)
-    assert value.cash_value == market.price(
+    assert value.cash_value == market.market_price(
         "MELON", inventory + committed + volume - 1)
 
 

@@ -9,11 +9,19 @@ Kaggle の Kaggriculture（2人対戦の農場シミュレーション、30日 �
 各層は他層の決定変数を直接最適化しない。層間では明示された状態・価格シグナル・
 数量要求だけを受け渡す。
 
-| 層 | 決めること | 実装 |
-|---|---|---|
-| **投資層** | どのタイルを何日目に何で埋めるか | `investment.py` + `invest_milp.py` |
-| **オペレーション層** | 本日の配置・巡回経路・雇用人数・実行アクション | `operations.py` + `ops_milp.py` |
-| **販売層** | 売却量とタイミング | `sales.py` |
+**コードは `kaggriculture.py` の1ファイル。** これがそのまま提出物でもある。
+中は上から順に 操作表 → 市場 → 販売層 → 投資層 → オペレーション層 → エージェント。
+
+| 層 | 決めること |
+|---|---|
+| **投資層** | どのタイルを何日目に何で埋めるか |
+| **オペレーション層** | 本日の配置・巡回経路・雇用人数・実行アクション |
+| **販売層** | 売却量とタイミング |
+
+1ファイルにしてあるのは提出単位がそうだからというだけではない。層を別々のモジュールに
+置いていたとき、コストを見積もる側と実際に動く側が離れて食い違った（ルートコストは倉庫の
+最寄り角から測られ、ユニットは最遠角にスポーンしていた）。同じファイルに並べば、その手の
+乖離は目で追える距離にある。
 
 - **投資層** — time-indexed MILP。`x[p,t]` = project p を day t に開始するタイル数。
   土地・資金・労務容量を制約に、季節終端の資金を最大化する。収益は市場の需要曲線を
@@ -44,22 +52,22 @@ Kaggle の Kaggriculture（2人対戦の農場シミュレーション、30日 �
 ```bash
 python -m venv .venv && .venv/bin/pip install kaggle-environments pulp pytest
 
-# テスト
-PYTHONPATH=src .venv/bin/python -m pytest tests/ -q
+# テスト（144件）
+.venv/bin/python -m pytest tests/ -q
 
 # 1エピソード
-PYTHONPATH=src .venv/bin/python -c "
-from kagg.evaluate import play
-from kagg.farm_agent import FarmAgent
+.venv/bin/python -c "
+import sys; sys.path[:0] = ['.', 'tests']
+from harness import play
+from kaggriculture import FarmAgent
 print(play(FarmAgent(investor='milp'), 'starter', seed=0, act_timeout=900))"
 
-# 提出物（単一ファイル）を作って、アーカイブから1エピソード流して検証する
+# submission.tar.gz を作り、展開して1エピソード流して検証する
 python scripts/build_submission.py
 ```
 
-`scripts/build_submission.py` は `submission.py` を吐く。層ごとに分かれた
-`src/kagg/` の各モジュールを逐語で埋め込み、読み込み時に `kagg.*` として登録するので、
-`investment.marginal_npv` のような修飾名はそのまま解決する。
+`tests/harness.py` は開発用の評価ループとレシピ単体シミュレータ。
+`kaggle_environments` に依存するので提出物には入れない。
 
 ## 現在地
 

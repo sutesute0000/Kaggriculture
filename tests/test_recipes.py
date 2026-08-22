@@ -10,8 +10,9 @@ environment and cross-checked by hand against kaggriculture.py.
 
 import pytest
 
-from kagg import recipes
-from kagg.simharness import run_recipe
+import kaggriculture as _K
+recipes = _K
+from harness import run_recipe
 
 
 # (recipe, expected harvests [(day, units)], expected total actions, occupancy)

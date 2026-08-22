@@ -4,7 +4,8 @@ decision off it, so a drift here silently corrupts every plan."""
 import pytest
 from kaggle_environments.envs.kaggriculture import kaggriculture as kg
 
-from kagg import market
+import kaggriculture as _K
+market = _K
 
 
 @pytest.mark.parametrize("item", market.PRODUCTS)
@@ -14,7 +15,7 @@ def test_price_matches_env(item):
     offsets = list(range(-2000, 2001, 7)) + [-9999, -1, 0, 1, 9999]
     for off in offsets:
         inv = I0 + off
-        assert market.price(item, inv) == kg.market_price(item, inv), (item, inv)
+        assert market.market_price(item, inv) == kg.market_price(item, inv), (item, inv)
 
 
 def test_params_match_env():
@@ -43,13 +44,13 @@ def test_pwl_tracks_true_revenue(item):
 def test_unlimited_sinks_never_hit_the_floor():
     """WHEAT and EGG are the only products that survive an unbounded glut."""
     for item, floor in (("WHEAT", 15), ("EGG", 30)):
-        assert market.price(item, market.MARKET_I0 + 20_000) > floor
+        assert market.market_price(item, market.MARKET_I0 + 20_000) > floor
 
 
 def test_premium_products_crash_fast():
     """A few dozen units is enough to destroy these markets."""
     for item in ("STRAWBERRY", "MILK", "WOOL"):
-        assert market.price(item, market.MARKET_I0 + 80) <= 1
+        assert market.market_price(item, market.MARKET_I0 + 80) <= 1
 
 
 def test_buy_then_sell_nets_zero():
